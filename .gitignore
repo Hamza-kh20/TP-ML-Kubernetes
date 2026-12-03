@@ -1,0 +1,14 @@
+# Secrets (NE JAMAIS COMMITER)
+k8s/01-secrets.yaml
+
+# Systèmes d'exploitation
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
